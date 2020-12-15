@@ -1,5 +1,5 @@
 **Welcome to the Pokemon-Game wiki!**
-![](C:\Users\Koral Elbaz\Desktop\Koral Document\PicGame\pokeball.gif)
+![](data/pokeball.gif)
 
 
 ***
