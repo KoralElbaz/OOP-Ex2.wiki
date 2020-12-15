@@ -1,5 +1,5 @@
 **Welcome to the Pokemon-Game wiki!**
-![](https://github.com/KoralElbaz/OOP-Ex2/blob/master/data/%20pokeball.gif)
+![](https://github.com/KoralElbaz/OOP-Ex2/blob/master/data/pokeball%20.gif)
 
 
 ***
