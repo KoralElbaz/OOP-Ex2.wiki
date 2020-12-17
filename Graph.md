@@ -1,1 +1,2 @@
-my garph
+The object DWGraph_DS object is responsible for creating, modifying and maintaining a graph.
+It uses Node and Edge objects to create vertices and edges, and keeps the Node in HashMap with the node key as the HashMap key.[more info](https://github.com/KoralElbaz/OOP-Ex2)
