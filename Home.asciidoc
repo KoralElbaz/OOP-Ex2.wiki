@@ -20,7 +20,7 @@ The goal of the user is to get the largest amount of score during the game.
 Each game last 30 or 60 sec . 
 ### How we get the largest amount in 30/60 sec?
 The agents will need to catch as many Pokemon as possible in the allotted time according to the chosen stage.
-We do this by using their algorithm to find the [shortest path](https://github.com/KoralElbaz/OOP-Ex2#shortestPath) in the graph.
+We do this by using their algorithm to find the [shortest path](https://github.com/KoralElbaz/OOP-Ex2) in the graph.
 Each agent has the shortest path to any Pokemon closest to it in the graph.
 The more Pokemon the agents catch, the higher the score.
 
