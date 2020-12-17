@@ -3,6 +3,6 @@
 
 
 
-# Welcome to Pokemon-Game wiki!
+# Welcome to Pokedmon-Game wiki!
 
 This project main subject is the game, and a lot of it (graps, algorithms) relay on Pokemon See this wiki for more information about thos subjects.
