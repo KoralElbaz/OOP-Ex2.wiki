@@ -1,4 +1,4 @@
-# # Algorithms
+
 
 The object  DWGraph_Algo  is holding a DWGraph_DS object, save/init to/from a file and responible of doing some algoritms on it as described below.
 
