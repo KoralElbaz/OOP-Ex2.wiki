@@ -1,9 +1,9 @@
 # Welcome to Pokemon-Game wiki!
 
 
-1.  [What Is Pokemon-Game?](https://github.com/KoralElbaz/OOP-Ex2/wiki#what)
-3.  [What Problem Does Pokemon-Game Solve?](https://github.com/KoralElbaz/OOP-Ex2/wiki#problem)
-4.  [What is this project?](https://github.com/KoralElbaz/OOP-Ex2/wiki#represents)
+1.  **What Is Pokemon-Game?**
+3.  **What Problem Does Pokemon-Game Solve?**
+4.  **What is this project?**
 
 
 
