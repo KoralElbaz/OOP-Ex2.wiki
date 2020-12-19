@@ -1,4 +1,3 @@
-
 # Class objects
 
 The game service  
@@ -23,7 +22,7 @@ Takes the Pokemon list from the arena and goes over it and creates the Pokemon o
 5. **drawGraph-** draws the graph. 
 Takes the graph from the arena and goes over the vertices and nodes. And sends to a function that draws the vertex and draws the egeds.
 
-7. **drawEdge-** draws the edges.
+6. **drawEdge-** draws the edges.
 The function maintains the side according to the source and destination geo location it draw a line using the JPanel function drawLine.
 
 7. **drawNode-** draws the nodes.  
@@ -32,7 +31,7 @@ Uses the geoLocation of the nodes in the graph and the fillOval function , fillO
 8. **drawAgants-** draws the agants.  
 Takes the Agants list from the arena and goes over it and creates the Agant on the graph by position.
 
-9.**drawInfo-** draws the info.  
+9. **drawInfo-** draws the info.  
 draws the agent's scores and the time left.
 
 **
