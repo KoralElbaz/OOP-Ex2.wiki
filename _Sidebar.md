@@ -1,6 +1,6 @@
 # Menu
 
--   [Home](https://github.com/neta-r/Ex2/wiki/Home)
+-   [Home](https://github.com/KoralElbaz/OOP-Ex2/wiki)
     
 -   Graph related classes:
     
