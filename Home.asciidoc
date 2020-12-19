@@ -5,6 +5,7 @@
 1.  **What Is Pokemon-Game?**
 3.  **What Problem Does Pokemon-Game Solve?**
 4.  **What is this project?**
+5. **Game progress**
 
 
 
@@ -30,4 +31,6 @@ The more Pokemon the agents catch, the higher the score.
 My project represents a  [**Weighted Graph**](https://github.com/KoralElbaz/OOP-Ex2/wiki/Graph)  and it can do some  [**Algorithms**](https://github.com/KoralElbaz/OOP-Ex2/wiki/Algorithms)  on it and show it on  [**Gui**](https://github.com/KoralElbaz/OOP-Ex2/wiki/GUI).
 
 Those are the 3 subjects of this wiki.
+
+##Game progress:
 
