@@ -1,5 +1,6 @@
 # Welcome to Pokemon-Game wiki!
 
+![logo](https://github.com/KoralElbaz/OOP-Ex2/tree/master/data/pokemon.png)
 
 1.  **What Is Pokemon-Game?**
 3.  **What Problem Does Pokemon-Game Solve?**
