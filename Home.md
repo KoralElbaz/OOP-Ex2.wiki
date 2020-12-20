@@ -34,3 +34,4 @@ My project represents a  [**Weighted Graph**](https://github.com/KoralElbaz/OOP-
 Those are the 3 subjects of this wiki.
 
 ## Game progress:
+![gra](https://github.com/KoralElbaz/OOP-Ex2/blob/master/data/grades.png)
