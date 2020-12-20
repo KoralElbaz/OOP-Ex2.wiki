@@ -14,7 +14,15 @@ private directed_weighted_graph myGraph;
  - **init-** to initialize the graph with a given graph.
  - **getGraph-** returns the graph.
  - **copy-** copies the graph to a new graph by number of nodes, number of edges.
- - **isConnected-**  I used Bfs algorithm, which is an efficient algorithm in which all the vertices of the graph pass laterally. His method starts at the graph node and goes through the collection with all of its neighbor nodes, marks that we visited them, and adds them to the list. After finishing with the current node continue to the next node in the list and repeat the same operation. Finally we check whether the size of the list of nodes we visited is equal to the size of all the vertices in the graph. After we run the algorithm on a specific vertex we change the direction of all the sides in the graph and check the connection again (run the algorithm again) .
+ - **isConnected-**  we used dfs algoritm. We ran the dfs algorithm on one specific vertex and checked if it is linked to all the vertices in the graph, then we reversed the direction of all the sides in the graph and checked again on the same vertex whether it is linked to all the vertices.
+
+dfs algorithm- The DFS algorithm is a recursive algorithm that uses the idea of backtracking. It involves exhaustive searches of all the nodes by going ahead, if possible, else by backtracking.
+Here, the word backtrack means that when you are moving forward and there are no more nodes along the current path, you move backwards on the same path to find nodes to traverse. All the nodes will be visited on the current path till all the unvisited nodes have been traversed after which the next path will be selected.
+This recursive nature of DFS can be implemented using lists. The basic idea is as follows:
+Pick a starting node and push all its adjacent nodes into a list.
+Choose a node from list to select the next node to visit and push all its adjacent nodes into a list.
+Repeat this process until the list is empty. However, ensure that the nodes that are visited are marked. This will prevent you from visiting the same node more than once. If you do not mark the nodes that are visited and you visit the same node more than once, you may end up in an infinite loop.
+
  
  - **buildReverseGraph-** this method update the tag of this graph's nodes to be Double.MAX_VALUE ,as in the beginning
  - **dfs-** Adds to the given list all the node are connect to him and indicates it.
